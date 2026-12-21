@@ -1,0 +1,38 @@
+
+:root{color-scheme:dark;--ice:#6ce8ff;--line:#293e57;--gold:#ffcc5a}
+*{box-sizing:border-box}
+body{margin:0;background:#071222;color:#f3f8ff;font:16px/1.8 "Malgun Gothic","Apple SD Gothic Neo",system-ui,sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+a{color:var(--ice);text-underline-offset:.24em}
+a:hover{color:white}
+header{background:#081727;border-bottom:1px solid var(--line)}
+.top,main,footer{width:min(1024px,91%);margin:auto}
+.top,.brand,nav,footer{display:flex;align-items:center}
+.top,footer{justify-content:space-between;gap:14px;flex-wrap:wrap}
+.top{padding:18px 0}
+.brand{font-size:19px;font-weight:900;gap:12px;color:white;text-decoration:none;line-height:1.2}
+.brand img{border-radius:11px}
+.brand small{display:block;font-size:10px;letter-spacing:.1em;color:#b0c6df;margin-top:3px}
+.brand small span{color:var(--ice)}
+nav{gap:clamp(10px,3vw,32px);font-size:14px}
+nav a{padding:8px 0;text-decoration:none;color:#c7d3e8}
+nav [aria-current]{border-bottom:2px solid var(--ice);color:white;font-weight:bold}
+.hero{width:100%;display:block;height:auto;margin:28px 0 36px;border-radius:12px}
+.label,b{color:var(--gold);letter-spacing:.1em;font-size:14px;font-weight:800}
+h1,h2{line-height:1.35;letter-spacing:-.04em}
+h1{font-size:clamp(30px,5vw,48px);margin:9px 0 14px}
+h2{font-size:21px;margin:7px 0 12px}
+p{color:#d1dfef;margin:0 0 1em}
+.lead{font-size:clamp(17px,2vw,20px);max-width:44em}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;margin:40px 0 30px}
+.steps section, .page section,footer,aside{border-top:1px solid var(--line);padding-top:24px}
+.steps b{font-family:monospace;font-size:19px;color:var(--ice)}
+.steps p{color:#bbcee6}
+.support{background:#102540;border-left:4px solid var(--ice);padding:24px clamp(16px,4vw,38px)}
+.support .arrow{color:var(--gold);font-weight:700}
+.page{max-width:760px;margin-top:clamp(34px,6vw,72px);font-size:17px}
+.page h1{font-size:clamp(28px,5vw,40px)}
+.page .date,aside,footer{font-size:14px;color:#aec5dc}
+.page .date{margin-bottom:32px}
+.page section,aside{margin-top:36px}
+footer{margin:54px auto 30px}
+@media(max-width:735px){.steps{grid-template-columns:1fr;gap:12px;margin:26px auto}.hero{margin:19px 0 24px}nav{gap:16px;flex-wrap:wrap;font-size:13px}.top{padding:15px 0 0;display:grid;gap:10px}.page{font-size:16px}.steps section{padding-top:15px}footer{gap:8px 16px}footer span{width:100%}h2{font-size:20px}}
